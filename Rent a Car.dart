@@ -77,8 +77,6 @@ void main()async{
             }else{
               print("Masin goturulmedi");
             }
-
-
           }
         }
 
@@ -86,7 +84,6 @@ void main()async{
         print("Seciminiz dogru deyil...");
         print("Error: $e");
       }
-
     }
 
     if(secim == 3){
@@ -104,26 +101,6 @@ void main()async{
         print("Seciminiz dogru deyil...");
         print("Error: $e");
       }
-    }
-    
-    
-    
-    
-    
-    
-    
-    
+    } 
   }
-  
-
-
-
-  
-
-
-
-
-
-
-
 }
